@@ -1,0 +1,29 @@
+body{
+    /* background: radial-gradient(orange,black);
+    background-repeat: no-repeat;
+    background-attachment: fixed; */
+    background:url('../earth.jpg');
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position: Top;
+    background-attachment: fixed;
+}
+
+form{
+    text-align: center;
+    
+}
+input{
+    color: #071630;
+    padding: 10px;
+    border: 4px solid #071630;
+    border-radius: 6px;
+
+}
+button{
+background: linear-gradient(#071630, white,#071630);
+    
+}
+::placeholder{
+    color: #071630 ;
+}
